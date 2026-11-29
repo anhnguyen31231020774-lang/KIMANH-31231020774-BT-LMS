@@ -1,0 +1,13 @@
+
+@model _31231020774_NguyenHoangKimAnh.Models.HoaDon
+
+<div class="text-end">
+    **Giỏ hàng của bạn:**
+    @Model.ChiTietHoaDons.Sum(x => x.SoLuong) sản phẩm,
+
+    @Model.TongTien.ToString("N0")
+
+    <a class="btn btn-primary btn-sm" asp-action="Checkout">
+        Checkout
+    </a>
+</div>
